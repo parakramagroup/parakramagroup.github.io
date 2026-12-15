@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Parakrama Group of Companies</title>
+  <meta name="description" content="Discover Parakrama Group of Companies — a generational conglomerate centered in Polonnaruwa with a digital business network across Sri Lanka." />
+  <meta property="og:title" content="About Us | Parakrama Group of Companies" />
+  <meta property="og:description" content="Rooted in vision, driven by the future. Learn about Parakrama Group's philosophy, leadership, and five business divisions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Parakrama Group of Companies" />
+  <meta property="og:image" content="assets/logos/parakrama-group.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="About Us | Parakrama Group of Companies" />
+  <meta name="twitter:description" content="Rooted in vision, driven by the future. Learn about Parakrama Group's philosophy, leadership, and five business divisions." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#7A1020" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { burgundy: '#7A1020', gold: '#D4AF62', cream: '#F7F3EB', obsidian: '#111111' },
+          fontFamily: { display: ['"Playfair Display"', 'Georgia', 'serif'], sans: ['Inter', 'sans-serif'], nav: ['"Plus Jakarta Sans"', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="about" class="bg-[#FBF9F4] text-[#111111] antialiased">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header" class="site-header">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <span class="logo-frame logo-badge-square h-11 w-11 shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <img src="assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" />
+        </span>
+        <span class="flex flex-col">
+          <span class="font-display text-base font-semibold tracking-wide text-white sm:text-lg">PARAKRAMA GROUP</span>
+          <span class="font-nav text-[10px] uppercase tracking-[0.22em] text-[#D4AF62]">Of Companies</span>
+        </span>
+      </a>
+      <nav aria-label="Primary Navigation" class="hidden items-center gap-7 lg:flex">
+        <a href="index.html" data-nav="home" class="nav-link">Home</a>
+        <a href="about.html" data-nav="about" class="nav-link">About Us</a>
+        <a href="businesses.html" data-nav="businesses" class="nav-link">Our Businesses</a>
+        <a href="leadership.html" data-nav="leadership" class="nav-link">Leadership</a>
+        <a href="portfolio.html" data-nav="portfolio" class="nav-link">Portfolio</a>
+        <a href="contact.html" data-nav="contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="btn-gold hidden !px-5 !py-2.5 !text-xs sm:inline-flex">Let's Connect</a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#D4AF62]/35 bg-black/40 text-white lg:hidden">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu-panel" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="flex items-center justify-between border-b border-[#D4AF62]/20 px-5 py-4">
+      <div class="flex items-center gap-3">
+        <span class="logo-frame logo-badge-square h-10 w-10">
+          <img src="assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" />
+        </span>
+        <span class="font-display text-base font-semibold text-white">Parakrama Group</span>
+      </div>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#D4AF62]/35 text-[#D4AF62]">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="space-y-6 px-6 py-8">
+      <nav aria-label="Mobile Primary Navigation" class="flex flex-col space-y-4">
+        <a href="index.html" data-nav="home" class="font-display text-2xl text-white hover:text-[#D4AF62]">Home</a>
+        <a href="about.html" data-nav="about" class="font-display text-2xl text-white hover:text-[#D4AF62]">About Us</a>
+        <a href="businesses.html" data-nav="businesses" class="font-display text-2xl text-white hover:text-[#D4AF62]">Our Businesses</a>
+        <a href="leadership.html" data-nav="leadership" class="font-display text-2xl text-white hover:text-[#D4AF62]">Leadership</a>
+        <a href="portfolio.html" data-nav="portfolio" class="font-display text-2xl text-white hover:text-[#D4AF62]">Portfolio</a>
+        <a href="contact.html" data-nav="contact" class="font-display text-2xl text-white hover:text-[#D4AF62]">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn-gold w-full">Let's Connect</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero-corporate relative overflow-hidden pt-32 pb-20 text-white sm:pt-40 sm:pb-24">
+      <div class="absolute inset-0 opacity-20">
+        <img src="assets/images/corporate/hero-atmosphere.jpg" alt="" class="h-full w-full object-cover" aria-hidden="true" />
+      </div>
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="section-eyebrow section-eyebrow--light hero-enter">Corporate Story</span>
+          <h1 class="font-display hero-enter-delay-1 mt-5 text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+            ROOTED IN VISION. DRIVEN BY THE FUTURE.
+          </h1>
+          <p class="hero-enter-delay-2 mt-6 text-lg leading-relaxed text-gray-200">
+            Parakrama Group of Companies is a generational conglomerate updated with a new vision — connecting Polonnaruwa to a thriving digital business network throughout Sri Lanka.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Introduction & Generational Business Vision -->
+    <section class="py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <div class="reveal-up lg:col-span-6">
+            <span class="section-eyebrow">Who We Are</span>
+            <h2 class="font-display mt-3 text-3xl font-semibold text-[#111111] sm:text-4xl">
+              A Generational Conglomerate With an Updated Vision
+            </h2>
+            <p class="mt-5 text-base leading-relaxed text-[#374151]">
+              Parakrama Group brings together diverse disciplines under one unified corporate umbrella. Centered in Polonnaruwa and extending its presence throughout Sri Lanka, the group operates as a connected digital business network built for long-term relevance.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-[#374151]">
+              Rather than limiting itself to a single industry, the group cultivates five specialized divisions — spanning software engineering, graphic design, photography, bridal artistry, and contemporary garments — each maintaining its own distinct craft while drawing strength from shared leadership and trust.
+            </p>
+          </div>
+          <div class="reveal-scale lg:col-span-6">
+            <div class="overflow-hidden rounded-2xl border border-[#D4AF62]/35 bg-[#111111] shadow-xl">
+              <img src="assets/images/corporate/polonnaruwa-heritage.jpg" alt="Polonnaruwa Vatadage heritage monument in Sri Lanka symbolizing enduring legacy" class="aspect-[16/10] w-full object-cover" loading="lazy" />
+              <div class="border-t border-[#D4AF62]/25 bg-[#111111] px-6 py-4 text-xs tracking-wide text-gray-300">
+                Centered in <span class="font-semibold text-[#D4AF62]">Polonnaruwa, Sri Lanka</span> &mdash; extending across the island through modern enterprise and creative craftsmanship.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision, Mission, Philosophy -->
+    <section class="bg-[#111111] py-20 text-white sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="section-eyebrow section-eyebrow--light">Guiding Principles</span>
+          <h2 class="font-display mt-3 text-3xl font-semibold sm:text-4xl">Corporate Philosophy, Vision &amp; Mission</h2>
+        </div>
+
+        <div class="mt-12 grid gap-8 md:grid-cols-3">
+          <article class="dark-luxury-card reveal-up p-8">
+            <span class="font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF62]">01 · Vision</span>
+            <h3 class="font-display mt-3 text-2xl font-semibold text-white">Future-Ready Network</h3>
+            <p class="mt-4 text-sm leading-relaxed text-gray-300">
+              To evolve a respected generational business group into a benchmark digital and creative conglomerate centered in Polonnaruwa and active across every region of Sri Lanka.
+            </p>
+          </article>
+
+          <article class="dark-luxury-card reveal-up delay-100 p-8">
+            <span class="font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF62]">02 · Mission</span>
+            <h3 class="font-display mt-3 text-2xl font-semibold text-white">Purposeful Excellence</h3>
+            <p class="mt-4 text-sm leading-relaxed text-gray-300">
+              To empower each of our five subsidiaries to deliver dedicated, modern solutions in technology, visual design, photography, bridal styling, and fashion while upholding shared integrity.
+            </p>
+          </article>
+
+          <article class="dark-luxury-card reveal-up delay-200 p-8">
+            <span class="font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF62]">03 · Philosophy</span>
+            <h3 class="font-display mt-3 text-2xl font-semibold text-white">Respect &amp; Renewal</h3>
+            <p class="mt-4 text-sm leading-relaxed text-gray-300">
+              True progress honors steady leadership while embracing software engineering, creative innovation, and digital infrastructure that carry a family-rooted enterprise forward.
+            </p>
+          </article>
+        </div>
+
+        <!-- Core Values -->
+        <div class="mt-14 rounded-2xl border border-[#D4AF62]/25 bg-white/5 p-8 sm:p-10">
+          <h3 class="font-display text-2xl font-semibold text-[#EAD29B]">Core Values</h3>
+          <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div>
+              <p class="font-nav text-sm font-semibold uppercase tracking-wider text-white">Integrity &amp; Trust</p>
+              <p class="mt-1.5 text-xs leading-relaxed text-gray-300">Transparent relationships with clients, partners, and communities.</p>
+            </div>
+            <div>
+              <p class="font-nav text-sm font-semibold uppercase tracking-wider text-white">Digital Innovation</p>
+              <p class="mt-1.5 text-xs leading-relaxed text-gray-300">Applying modern software and technology to solve real business needs.</p>
+            </div>
+            <div>
+              <p class="font-nav text-sm font-semibold uppercase tracking-wider text-white">Creative Craft</p>
+              <p class="mt-1.5 text-xs leading-relaxed text-gray-300">Expressive design, refined photography, bridal artistry, and tailored style.</p>
+            </div>
+            <div>
+              <p class="font-nav text-sm font-semibold uppercase tracking-wider text-white">Generational Vision</p>
+              <p class="mt-1.5 text-xs leading-relaxed text-gray-300">Building durable value across leadership transitions and new markets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Five Divisions & Leadership Summary -->
+    <section class="py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <span class="section-eyebrow">Ecosystem Overview</span>
+            <h2 class="font-display mt-3 text-3xl font-semibold text-[#111111] sm:text-4xl">Five Distinct Divisions. One Group.</h2>
+          </div>
+          <a href="businesses.html" class="btn-burgundy">Explore All Businesses</a>
+        </div>
+
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+          <a href="businesses/software-developments.html" class="luxury-card group flex flex-col p-6">
+            <span class="logo-frame logo-badge-square h-16 w-16"><img src="assets/logos/parakrama-software-developments.jpg" alt="Parakrama Software Developments logo" loading="lazy" /></span>
+            <h3 class="font-display mt-4 text-lg font-semibold text-[#111111] group-hover:text-[#7A1020]">Parakrama Software Developments</h3>
+            <p class="mt-2 text-xs text-[#4B5563]">Software Engineering &amp; Technology</p>
+          </a>
+          <a href="businesses/graphics.html" class="luxury-card group flex flex-col p-6">
+            <span class="logo-frame logo-badge-square h-16 w-16"><img src="assets/logos/parakrama-graphics.jpg" alt="Parakrama Graphics logo" loading="lazy" /></span>
+            <h3 class="font-display mt-4 text-lg font-semibold text-[#111111] group-hover:text-[#7A1020]">Parakrama Graphics</h3>
+            <p class="mt-2 text-xs text-[#4B5563]">Creative Design &amp; Brand Identity</p>
+          </a>
+          <a href="businesses/photography.html" class="luxury-card group flex flex-col p-6">
+            <span class="logo-frame logo-badge-wide h-16 w-full max-w-[170px]"><img src="assets/logos/viduhansa-parakrama-photography.jpg" alt="Viduhansa Parakrama Photography logo" loading="lazy" /></span>
+            <h3 class="font-display mt-4 text-lg font-semibold text-[#111111] group-hover:text-[#7A1020]">Viduhansa Parakrama Photography</h3>
+            <p class="mt-2 text-xs text-[#4B5563]">Portrait, Wedding &amp; Event Studio</p>
+          </a>
+          <a href="businesses/dew-bridals.html" class="luxury-card group flex flex-col p-6">
+            <span class="logo-frame logo-badge-square h-16 w-16"><img src="assets/logos/dew-bridals.jpg" alt="Dew Bridals logo" loading="lazy" /></span>
+            <h3 class="font-display mt-4 text-lg font-semibold text-[#111111] group-hover:text-[#7A1020]">Dew Bridals</h3>
+            <p class="mt-2 text-xs text-[#4B5563]">Bridal Fashion &amp; Wedding Styling</p>
+          </a>
+          <a href="businesses/dew-garments.html" class="luxury-card group flex flex-col p-6">
+            <span class="logo-frame logo-badge-square h-16 w-16"><img src="assets/logos/dew-garments.jpg" alt="Dew Garments logo" loading="lazy" /></span>
+            <h3 class="font-display mt-4 text-lg font-semibold text-[#111111] group-hover:text-[#7A1020]">Dew Garments</h3>
+            <p class="mt-2 text-xs text-[#4B5563]">Fashion Collections &amp; Custom Clothing</p>
+          </a>
+        </div>
+
+        <div class="mt-14 rounded-2xl border border-[#7A1020]/15 bg-[#F7F3EB] p-8 sm:p-10">
+          <div class="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+            <div>
+              <span class="section-eyebrow">Stewardship</span>
+              <h3 class="font-display mt-2 text-2xl font-semibold text-[#111111]">Guided by Indika Mohan Parakrama &amp; Viduhansa Parakrama</h3>
+              <p class="mt-2 max-w-2xl text-sm text-[#4B5563]">
+                Current Head Indika Mohan Parakrama directs the group alongside Co-Director Viduhansa Parakrama, an advanced software engineer driving digital growth and future leadership readiness.
+              </p>
+            </div>
+            <a href="leadership.html" class="btn-burgundy shrink-0">View Leadership</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#D4AF62]/25 bg-[#0A0A0C] text-gray-300">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+        <div class="flex items-center gap-3">
+          <span class="logo-frame logo-badge-square h-12 w-12">
+            <img src="assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" loading="lazy" />
+          </span>
+          <div>
+            <p class="font-display text-base font-semibold text-white">Parakrama Group of Companies</p>
+            <p class="text-xs text-gray-400">parakramagroupnet@gmail.com &middot; +94 11 790 6409</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-6 text-xs text-gray-400">
+          <a href="index.html" class="hover:text-white">Home</a>
+          <a href="businesses.html" class="hover:text-white">Our Businesses</a>
+          <a href="leadership.html" class="hover:text-white">Leadership</a>
+          <a href="portfolio.html" class="hover:text-white">Portfolio</a>
+          <a href="contact.html" class="hover:text-white">Contact</a>
+          <a href="privacy-policy.html" class="hover:text-white">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" class="back-to-top" aria-label="Back to top">
+    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

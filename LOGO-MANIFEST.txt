@@ -1,0 +1,10 @@
+Original logo asset manifest (source files preserved at supplied pixel dimensions)
+
+1. Parakrama Group of Companies — parakrama-group.jpg — 1536 x 1536
+2. Parakrama Software Developments — parakrama-software-developments.jpg — 1536 x 1536
+3. Parakrama Graphics — parakrama-graphics.jpg — 1536 x 1536
+4. Viduhansa Parakrama Photography — viduhansa-parakrama-photography.jpg — 1536 x 513
+5. Dew Bridals — dew-bridals.jpg — 1536 x 1536
+6. Dew Garments — dew-garments.jpg — 1536 x 1536
+
+All six files are copied from the user-provided originals. No visual redesign or recoloring was applied.

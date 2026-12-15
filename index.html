@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parakrama Group of Companies | One Vision. A Legacy of Possibilities.</title>
+  <meta name="description" content="Parakrama Group of Companies is a generational conglomerate centered in Polonnaruwa and extending throughout Sri Lanka across software, graphics, photography, bridal styling, and fashion." />
+  <meta property="og:title" content="Parakrama Group of Companies | Digital Corporate Ecosystem" />
+  <meta property="og:description" content="Empowering Innovation. Inspiring Creativity. Building Tomorrow across five specialized business divisions in Sri Lanka." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Parakrama Group of Companies" />
+  <meta property="og:image" content="assets/logos/parakrama-group.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Parakrama Group of Companies | One Vision. A Legacy of Possibilities." />
+  <meta name="twitter:description" content="Generational conglomerate centered in Polonnaruwa and extending throughout Sri Lanka across software, graphics, photography, bridal styling, and fashion." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#7A1020" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Parakrama Group of Companies",
+      "description": "A generational conglomerate with an updated vision centered in Polonnaruwa and extending throughout Sri Lanka.",
+      "email": "parakramagroupnet@gmail.com",
+      "telephone": ["+94117906409", "+94729984072"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Polonnaruwa",
+        "addressCountry": "LK"
+      },
+      "areaServed": "Sri Lanka",
+      "sameAs": ["https://gravatar.com/parakramagroup"]
+    }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            burgundy: '#7A1020',
+            gold: '#D4AF62',
+            cream: '#F7F3EB',
+            obsidian: '#111111'
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+            nav: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="home" class="bg-[#FBF9F4] text-[#111111] antialiased">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Transparent Header -->
+  <header id="site-header" class="site-header">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
+        <span class="logo-frame logo-badge-square h-11 w-11 shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <img src="assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" />
+        </span>
+        <span class="flex flex-col">
+          <span class="font-display text-base font-semibold tracking-wide text-white sm:text-lg">PARAKRAMA GROUP</span>
+          <span class="font-nav text-[10px] uppercase tracking-[0.22em] text-[#D4AF62]">Of Companies</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden items-center gap-7 lg:flex">
+        <a href="index.html" data-nav="home" class="nav-link">Home</a>
+        <a href="about.html" data-nav="about" class="nav-link">About Us</a>
+        <a href="businesses.html" data-nav="businesses" class="nav-link">Our Businesses</a>
+        <a href="leadership.html" data-nav="leadership" class="nav-link">Leadership</a>
+        <a href="portfolio.html" data-nav="portfolio" class="nav-link">Portfolio</a>
+        <a href="contact.html" data-nav="contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="btn-gold hidden !px-5 !py-2.5 !text-xs sm:inline-flex">Let's Connect</a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#D4AF62]/35 bg-black/40 text-white lg:hidden">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-menu" class="mobile-menu-panel" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="flex items-center justify-between border-b border-[#D4AF62]/20 px-5 py-4">
+      <div class="flex items-center gap-3">
+        <span class="logo-frame logo-badge-square h-10 w-10">
+          <img src="assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" />
+        </span>
+        <span class="font-display text-base font-semibold text-white">Parakrama Group</span>
+      </div>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#D4AF62]/35 text-[#D4AF62]">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="space-y-6 px-6 py-8">
+      <nav aria-label="Mobile Primary Navigation" class="flex flex-col space-y-4">
+        <a href="index.html" data-nav="home" class="font-display text-2xl text-white hover:text-[#D4AF62]">Home</a>
+        <a href="about.html" data-nav="about" class="font-display text-2xl text-white hover:text-[#D4AF62]">About Us</a>
+        <a href="businesses.html" data-nav="businesses" class="font-display text-2xl text-white hover:text-[#D4AF62]">Our Businesses</a>
+        <a href="leadership.html" data-nav="leadership" class="font-display text-2xl text-white hover:text-[#D4AF62]">Leadership</a>
+        <a href="portfolio.html" data-nav="portfolio" class="font-display text-2xl text-white hover:text-[#D4AF62]">Portfolio</a>
+        <a href="contact.html" data-nav="contact" class="font-display text-2xl text-white hover:text-[#D4AF62]">Contact</a>
+      </nav>
+      <div class="gold-divider"></div>
+      <div>
+        <p class="font-nav text-xs uppercase tracking-[0.2em] text-[#D4AF62]">Five Business Divisions</p>
+        <ul class="mt-3 space-y-2.5 text-sm text-gray-300">
+          <li><a href="businesses/software-developments.html" class="hover:text-[#D4AF62]">Parakrama Software Developments</a></li>
+          <li><a href="businesses/graphics.html" class="hover:text-[#D4AF62]">Parakrama Graphics</a></li>
+          <li><a href="businesses/photography.html" class="hover:text-[#D4AF62]">Viduhansa Parakrama Photography</a></li>
+          <li><a href="businesses/dew-bridals.html" class="hover:text-[#D4AF62]">Dew Bridals</a></li>
+          <li><a href="businesses/dew-garments.html" class="hover:text-[#D4AF62]">Dew Garments</a></li>
+        </ul>
+      </div>
+      <a href="contact.html" class="btn-gold w-full">Let's Connect</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section class="hero-corporate relative flex min-h-screen items-center overflow-hidden pt-28 pb-20 text-white">
+      <!-- Atmospheric Architectural Background -->
+      <div class="absolute inset-0 opacity-25">
+        <img src="assets/images/corporate/hero-atmosphere.jpg" alt="" class="h-full w-full object-cover" aria-hidden="true" />
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#0A0A0C]/95 via-[#28040A]/75 to-[#0A0A0C]/85" aria-hidden="true"></div>
+
+      <div class="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-14 lg:grid-cols-12">
+          <!-- Copy -->
+          <div class="lg:col-span-7">
+            <span class="section-eyebrow section-eyebrow--light hero-enter">
+              Polonnaruwa &middot; Sri Lanka Business Network
+            </span>
+
+            <h1 class="font-display hero-title-clamp hero-enter-delay-1 mt-6 font-semibold tracking-tight text-white">
+              ONE VISION.<br />
+              <span class="text-[#D4AF62]">A LEGACY OF POSSIBILITIES.</span>
+            </h1>
+
+            <p class="font-display hero-enter-delay-2 mt-5 text-xl italic text-[#EAD29B] sm:text-2xl">
+              Empowering Innovation. Inspiring Creativity. Building Tomorrow.
+            </p>
+
+            <p class="hero-enter-delay-2 mt-6 max-w-2xl text-base leading-relaxed text-gray-200 sm:text-lg">
+              Parakrama Group of Companies brings together technology, creative excellence, photography, bridal artistry, and fashion under one progressive business vision.
+            </p>
+
+            <div class="hero-enter-delay-3 mt-10 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
+              <a href="businesses.html" class="btn-gold">Explore Our Businesses</a>
+              <a href="about.html" class="btn-outline-gold">Discover Our Story</a>
+            </div>
+          </div>
+
+          <!-- Royal Lion Emblem Focal Showcase -->
+          <div class="flex justify-center lg:col-span-5 lg:justify-end">
+            <div class="hero-emblem-halo relative flex items-center justify-center rounded-full p-6 sm:p-10">
+              <div class="animate-emblem-float overflow-hidden rounded-full border-2 border-[#D4AF62]/70 bg-[#111111] p-2 shadow-2xl">
+                <div class="logo-frame aspect-square w-60 rounded-full sm:w-80 lg:w-[340px]">
+                  <img src="assets/logos/parakrama-group.jpg" alt="Original royal gold lion emblem of Parakrama Group of Companies" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. COMPANY INTRODUCTION -->
+    <section class="py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <div class="reveal-up lg:col-span-6">
+            <span class="section-eyebrow">Corporate Identity</span>
+            <h2 class="font-display mt-3 text-3xl font-semibold leading-tight text-[#111111] sm:text-5xl">
+              MORE THAN A BUSINESS GROUP.
+            </h2>
+            <p class="mt-6 text-base leading-relaxed text-[#374151] sm:text-lg">
+              Parakrama Group represents a growing network of diverse businesses united by a shared vision of innovation, creativity, and future development.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-[#4B5563]">
+              As a generational conglomerate updated with a new vision, the group operates as a digital business network centered in <strong>Polonnaruwa</strong> and extending throughout <strong>Sri Lanka</strong> — delivering specialized excellence across five distinct industries.
+            </p>
+            <div class="mt-8 grid grid-cols-2 gap-6 border-t border-[#111111]/10 pt-8">
+              <div>
+                <p class="font-display text-2xl font-semibold text-[#7A1020]">Polonnaruwa</p>
+                <p class="mt-1 text-xs uppercase tracking-[0.14em] text-[#4B5563]">Group Center &amp; Roots</p>
+              </div>
+              <div>
+                <p class="font-display text-2xl font-semibold text-[#7A1020]">Sri Lanka</p>
+                <p class="mt-1 text-xs uppercase tracking-[0.14em] text-[#4B5563]">Islandwide Digital Reach</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal-scale lg:col-span-6">
+            <div class="overflow-hidden rounded-2xl border border-[#D4AF62]/35 bg-[#111111] shadow-2xl">
+              <img src="assets/images/corporate/polonnaruwa-heritage.jpg" alt="Historic Polonnaruwa Vatadage stone monument in Sri Lanka" class="aspect-[16/10] w-full object-cover" loading="lazy" />
+              <div class="flex flex-wrap items-center justify-between gap-3 px-6 py-4 text-xs text-gray-300">
+                <span>Grounded in <strong class="text-[#D4AF62]">Polonnaruwa</strong></span>
+                <a href="about.html" class="font-nav font-semibold uppercase tracking-wider text-[#EAD29B] hover:underline">Read Corporate Story &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BUSINESS NETWORK (FIVE SUBSIDIARIES) -->
+    <section class="bg-[#111111] py-20 text-white sm:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 border-b border-white/10 pb-10 md:flex-row md:items-end">
+          <div class="max-w-2xl">
+            <span class="section-eyebrow section-eyebrow--light">Our Ecosystem</span>
+            <h2 class="font-display mt-3 text-3xl font-semibold text-white sm:text-5xl">Five Businesses. Distinct Identities.</h2>
+          </div>
+          <a href="businesses.html" class="btn-outline-gold shrink-0">View Full Directory</a>
+        </div>
+
+        <div class="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <!-- 01 Software Developments -->
+          <article class="dark-luxury-card reveal-up group flex flex-col overflow-hidden !border-[#00E5FF]/25">
+            <div class="media-zoom-wrap relative aspect-[16/10] bg-[#050B18]">
+              <img src="assets/images/software/software-hero.jpg" alt="Parakrama Software Developments digital engineering concept" class="h-full w-full object-cover" loading="lazy" />
+              <span class="absolute top-4 left-4 rounded-full bg-[#050B18]/85 px-3 py-1 font-nav text-[10px] font-semibold uppercase tracking-[0.16em] text-[#00E5FF]">
+                Software &amp; Technology
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-7">
+              <div>
+                <div class="flex items-center gap-4">
+                  <span class="logo-frame logo-badge-square h-14 w-14 shrink-0 !border-[#00E5FF]/40">
+                    <img src="assets/logos/parakrama-software-developments.jpg" alt="Parakrama Software Developments logo" loading="lazy" />
+                  </span>
+                  <h3 class="font-display text-xl font-semibold text-white">Parakrama Software Developments</h3>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed text-gray-300">
+                  Website development, custom software, web applications, business management systems, and forward-looking technology consulting.
+                </p>
+              </div>
+              <a href="businesses/software-developments.html" class="mt-6 inline-flex items-center gap-2 font-nav text-xs font-semibold uppercase tracking-[0.16em] text-[#00E5FF] group-hover:translate-x-1 transition-transform">
+                Explore More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- 02 Parakrama Graphics -->
+          <article class="dark-luxury-card reveal-up delay-100 group flex flex-col overflow-hidden !border-[#00D4FF]/25">
+            <div class="media-zoom-wrap relative aspect-[16/10] bg-[#071124]">
+              <img src="assets/images/graphics/graphics-hero.jpg" alt="Parakrama Graphics brand identity color palette studio" class="h-full w-full object-cover" loading="lazy" />
+              <span class="absolute top-4 left-4 rounded-full bg-[#071124]/85 px-3 py-1 font-nav text-[10px] font-semibold uppercase tracking-[0.16em] text-[#38BDF8]">
+                Creative Design &amp; Graphics
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-7">
+              <div>
+                <div class="flex items-center gap-4">
+                  <span class="logo-frame logo-badge-square h-14 w-14 shrink-0 !border-[#00D4FF]/40">
+                    <img src="assets/logos/parakrama-graphics.jpg" alt="Parakrama Graphics logo" loading="lazy" />
+                  </span>
+                  <h3 class="font-display text-xl font-semibold text-white">Parakrama Graphics</h3>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed text-gray-300">
+                  Expressive logo design, complete brand identity, social media visuals, digital artwork, and modern advertising designs.
+                </p>
+              </div>
+              <a href="businesses/graphics.html" class="mt-6 inline-flex items-center gap-2 font-nav text-xs font-semibold uppercase tracking-[0.16em] text-[#38BDF8] group-hover:translate-x-1 transition-transform">
+                Explore More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- 03 Viduhansa Parakrama Photography -->
+          <article class="dark-luxury-card reveal-up delay-200 group flex flex-col overflow-hidden !border-white/20">
+            <div class="media-zoom-wrap relative aspect-[16/10] bg-[#0B0B0B]">
+              <img src="assets/images/photography/photo-hero.jpg" alt="Viduhansa Parakrama Photography studio camera" class="h-full w-full object-cover grayscale" loading="lazy" />
+              <span class="absolute top-4 left-4 rounded-full bg-black/85 px-3 py-1 font-nav text-[10px] font-semibold uppercase tracking-[0.16em] text-white">
+                Professional Photography
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-7">
+              <div>
+                <div class="space-y-3">
+                  <span class="logo-frame logo-badge-wide h-12 w-36">
+                    <img src="assets/logos/viduhansa-parakrama-photography.jpg" alt="Viduhansa Parakrama Photography logo" loading="lazy" />
+                  </span>
+                  <h3 class="font-display text-xl font-semibold text-white">Viduhansa Parakrama Photography</h3>
+                </div>
+                <p class="mt-3 text-sm leading-relaxed text-gray-300">
+                  Luxury monochrome and editorial storytelling across portrait, wedding, event, and creative photography projects.
+                </p>
+              </div>
+              <a href="businesses/photography.html" class="mt-6 inline-flex items-center gap-2 font-nav text-xs font-semibold uppercase tracking-[0.16em] text-white group-hover:translate-x-1 transition-transform">
+                Explore More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- 04 Dew Bridals -->
+          <article class="dark-luxury-card reveal-up group flex flex-col overflow-hidden !border-[#D4AF62]/35">
+            <div class="media-zoom-wrap relative aspect-[16/10] bg-[#28040A]">
+              <img src="assets/images/bridals/bridals-hero.jpg" alt="Dew Bridals luxury bridal atelier interior" class="h-full w-full object-cover" loading="lazy" />
+              <span class="absolute top-4 left-4 rounded-full bg-[#7A1020]/90 px-3 py-1 font-nav text-[10px] font-semibold uppercase tracking-[0.16em] text-[#EAD29B]">
+                Bridal Fashion &amp; Styling
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-7">
+              <div>
+                <div class="flex items-center gap-4">
+                  <span class="logo-frame logo-badge-square h-14 w-14 shrink-0">
+                    <img src="assets/logos/dew-bridals.jpg" alt="Dew Bridals logo" loading="lazy" />
+                  </span>
+                  <h3 class="font-display text-xl font-semibold text-white">Dew Bridals</h3>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed text-gray-300">
+                  Romantic, refined bridal dressing, wedding beauty artistry, bespoke bridal styling, and complete bridal packages.
+                </p>
+              </div>
+              <a href="businesses/dew-bridals.html" class="mt-6 inline-flex items-center gap-2 font-nav text-xs font-semibold uppercase tracking-[0.16em] text-[#D4AF62] group-hover:translate-x-1 transition-transform">
+                Explore More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- 05 Dew Garments -->
+          <article class="dark-luxury-card reveal-up delay-100 group flex flex-col overflow-hidden !border-[#D4AF62]/35">
+            <div class="media-zoom-wrap relative aspect-[16/10] bg-[#101012]">
+              <img src="assets/images/garments/garments-hero.jpg" alt="Dew Garments luxury fashion showroom" class="h-full w-full object-cover" loading="lazy" />
+              <span class="absolute top-4 left-4 rounded-full bg-[#101012]/90 px-3 py-1 font-nav text-[10px] font-semibold uppercase tracking-[0.16em] text-[#D4AF62]">
+                Fashion &amp; Garments
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col justify-between p-7">
+              <div>
+                <div class="flex items-center gap-4">
+                  <span class="logo-frame logo-badge-square h-14 w-14 shrink-0">
+                    <img src="assets/logos/dew-garments.jpg" alt="Dew Garments logo" loading="lazy" />
+                  </span>
+                  <h3 class="font-display text-xl font-semibold text-white">Dew Garments</h3>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed text-gray-300">
+                  Contemporary clothing collections, tailored garment products, and custom clothing styled for modern elegance.
+                </p>
+              </div>
+              <a href="businesses/dew-garments.html" class="mt-6 inline-flex items-center gap-2 font-nav text-xs font-semibold uppercase tracking-[0.16em] text-[#D4AF62] group-hover:translate-x-1 transition-transform">
+                Explore More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Group Ecosystem Card -->
+          <article class="reveal-up delay-200 flex flex-col justify-between rounded-[1.25rem] border border-[#D4AF62]/40 bg-gradient-to-br from-[#7A1020] via-[#4A0812] to-[#1A0408] p-8 text-white">
+            <div>
+              <span class="font-nav text-[11px] font-semibold uppercase tracking-[0.2em] text-[#EAD29B]">Connected Network</span>
+              <h3 class="font-display mt-3 text-2xl font-semibold">Need Cross-Division Solutions?</h3>
+              <p class="mt-4 text-sm leading-relaxed text-gray-200">
+                From digital platforms and brand graphics to wedding photography, bridal styling, and custom garments — reach the entire Parakrama Group from one desk.
+              </p>
+            </div>
+            <div class="mt-8">
+              <a href="contact.html" class="btn-gold w-full">Connect With Group</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. VISION SECTION -->
+    <section class="py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <div class="reveal-scale lg:col-span-6">
+            <div class="overflow-hidden rounded-2xl border border-[#D4AF62]/30 shadow-2xl">
+              <img src="assets/images/corporate/vision-network.jpg" alt="Modern golden glass architectural facade representing progressive vision" class="aspect-[16/10] w-full object-cover" loading="lazy" />
+            </div>
+          </div>
+          <div class="reveal-up lg:col-span-6">
+            <span class="section-eyebrow">Future Outlook</span>
+            <h2 class="font-display mt-3 text-3xl font-semibold text-[#111111] sm:text-5xl">
+              BUILDING TODAY. SHAPING TOMORROW.
+            </h2>
+            <p class="mt-6 text-base leading-relaxed text-[#374151] sm:text-lg">
+              Parakrama Group's future-oriented vision bridges generational business trust with modern digital architecture. By uniting software development, visual branding, studio photography, bridal artistry, and contemporary garments, the group creates lasting value across Sri Lanka.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a href="about.html" class="btn-burgundy">Our Corporate Philosophy</a>
+              <a href="leadership.html" class="inline-flex items-center gap-2 rounded-md border border-[#7A1020]/30 px-6 py-3.5 font-nav text-xs font-semibold uppercase tracking-[0.14em] text-[#7A1020] hover:bg-[#7A1020]/5">
+                Meet Leadership &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LEADERSHIP PREVIEW -->
+    <section class="bg-[#F7F3EB] py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <span class="section-eyebrow">Executive Direction</span>
+            <h2 class="font-display mt-3 text-3xl font-semibold text-[#111111] sm:text-4xl">Leadership &amp; Digital Vision</h2>
+          </div>
+          <a href="leadership.html" class="font-nav text-xs font-semibold uppercase tracking-[0.16em] text-[#7A1020] hover:underline">
+            Full Leadership Profile &rarr;
+          </a>
+        </div>
+
+        <div class="mt-12 grid gap-8 md:grid-cols-2">
+          <!-- Current Head -->
+          <article class="luxury-card reveal-up flex flex-col justify-between p-8 sm:p-10">
+            <div>
+              <div class="flex items-center justify-between gap-4">
+                <div class="flex h-16 w-16 items-center justify-center rounded-xl bg-[#7A1020] font-display text-xl font-semibold text-[#D4AF62]">
+                  IMP
+                </div>
+                <span class="rounded-full bg-[#7A1020]/10 px-3.5 py-1 font-nav text-[11px] font-semibold uppercase tracking-[0.14em] text-[#7A1020]">
+                  Current Head
+                </span>
+              </div>
+              <h3 class="font-display mt-6 text-2xl font-semibold text-[#111111]">Indika Mohan Parakrama</h3>
+              <p class="mt-1 font-nav text-xs font-semibold uppercase tracking-[0.14em] text-[#9B7832]">
+                Current Head of Parakrama Group of Companies
+              </p>
+              <p class="mt-4 text-sm leading-relaxed text-[#4B5563]">
+                Leading Parakrama Group with a renewed vision for its generational business network across Polonnaruwa and Sri Lanka.
+              </p>
+            </div>
+          </article>
+
+          <!-- Co-Director -->
+          <article class="luxury-card reveal-up delay-100 flex flex-col justify-between p-8 sm:p-10">
+            <div>
+              <div class="flex items-center justify-between gap-4">
+                <div class="flex h-16 w-16 items-center justify-center rounded-xl bg-[#111111] font-display text-xl font-semibold text-[#D4AF62]">
+                  VP
+                </div>
+                <span class="rounded-full bg-[#111111]/10 px-3.5 py-1 font-nav text-[11px] font-semibold uppercase tracking-[0.14em] text-[#111111]">
+                  Co-Director
+                </span>
+              </div>
+              <h3 class="font-display mt-6 text-2xl font-semibold text-[#111111]">Viduhansa Parakrama</h3>
+              <p class="mt-1 font-nav text-xs font-semibold uppercase tracking-[0.14em] text-[#9B7832]">
+                Co-Director | Advanced Software Engineer
+              </p>
+              <p class="mt-4 text-sm leading-relaxed text-[#4B5563]">
+                Contributing to the group's growth through software engineering, innovation, and digital development — looking forward to leading the group in the future.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FEATURED PORTFOLIO PREVIEW -->
+    <section class="py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <span class="section-eyebrow">Selected Concepts</span>
+            <h2 class="font-display mt-3 text-3xl font-semibold text-[#111111] sm:text-4xl">Featured Division Showcases</h2>
+            <p class="mt-2 text-sm text-[#4B5563]">
+              Illustrative demonstration showcases representing service aesthetics across our five divisions.
+            </p>
+          </div>
+          <a href="portfolio.html" class="btn-burgundy shrink-0">Explore Full Portfolio</a>
+        </div>
+
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+          <button type="button"
+            data-lightbox-src="assets/images/software/software-systems.jpg"
+            data-lightbox-title="Enterprise Software System Concept"
+            data-lightbox-category="Software Development · Concept Showcase"
+            data-lightbox-desc="Demonstration concept illustrating custom business management software and web applications."
+            class="luxury-card reveal-up group overflow-hidden text-left">
+            <div class="media-zoom-wrap relative aspect-[4/3]">
+              <img src="assets/images/software/software-systems.jpg" alt="Demonstration business analytics system interface" class="h-full w-full object-cover" loading="lazy" />
+              <span class="demo-pill absolute top-2.5 left-2.5 bg-black/80 text-[#00E5FF]">Demo</span>
+            </div>
+            <div class="p-4">
+              <p class="font-nav text-[10px] font-semibold uppercase tracking-wider text-[#1D7AFC]">Software</p>
+              <h3 class="font-display mt-1 text-base font-semibold">Management UI</h3>
+            </div>
+          </button>
+
+          <button type="button"
+            data-lightbox-src="assets/images/graphics/graphics-campaign.jpg"
+            data-lightbox-title="Typography &amp; Brand Identity Study"
+            data-lightbox-category="Graphic Design · Concept Showcase"
+            data-lightbox-desc="Demonstration visual showcasing font pairing and brand identity craftsmanship."
+            class="luxury-card reveal-up delay-100 group overflow-hidden text-left">
+            <div class="media-zoom-wrap relative aspect-[4/3]">
+              <img src="assets/images/graphics/graphics-campaign.jpg" alt="Demonstration typography and brand design workstation" class="h-full w-full object-cover" loading="lazy" />
+              <span class="demo-pill absolute top-2.5 left-2.5 bg-black/80 text-[#00D4FF]">Demo</span>
+            </div>
+            <div class="p-4">
+              <p class="font-nav text-[10px] font-semibold uppercase tracking-wider text-[#2563EB]">Graphics</p>
+              <h3 class="font-display mt-1 text-base font-semibold">Brand Typography</h3>
+            </div>
+          </button>
+
+          <button type="button"
+            data-lightbox-src="assets/images/photography/photo-event.jpg"
+            data-lightbox-title="Monochrome Architectural Hall"
+            data-lightbox-category="Photography · Concept Showcase"
+            data-lightbox-desc="Demonstration monochrome photography aesthetic for gala events and editorial coverage."
+            class="luxury-card reveal-up delay-200 group overflow-hidden text-left">
+            <div class="media-zoom-wrap relative aspect-[4/3]">
+              <img src="assets/images/photography/photo-event.jpg" alt="Demonstration black and white architectural hall photography" class="h-full w-full object-cover" loading="lazy" />
+              <span class="demo-pill absolute top-2.5 left-2.5 bg-black/80 text-white">Demo</span>
+            </div>
+            <div class="p-4">
+              <p class="font-nav text-[10px] font-semibold uppercase tracking-wider text-[#111111]">Photography</p>
+              <h3 class="font-display mt-1 text-base font-semibold">Editorial Mono</h3>
+            </div>
+          </button>
+
+          <button type="button"
+            data-lightbox-src="assets/images/bridals/bridals-draping.jpg"
+            data-lightbox-title="Lace Gown &amp; Floral Bouquet Study"
+            data-lightbox-category="Bridal · Concept Showcase"
+            data-lightbox-desc="Demonstration bridal styling visual highlighting lace couture and bouquet coordination."
+            class="luxury-card reveal-up delay-300 group overflow-hidden text-left">
+            <div class="media-zoom-wrap relative aspect-[4/3]">
+              <img src="assets/images/bridals/bridals-draping.jpg" alt="Demonstration bridal lace dress and bouquet styling" class="h-full w-full object-cover" loading="lazy" />
+              <span class="demo-pill absolute top-2.5 left-2.5 bg-[#7A1020]/90 text-[#EAD29B]">Demo</span>
+            </div>
+            <div class="p-4">
+              <p class="font-nav text-[10px] font-semibold uppercase tracking-wider text-[#7A1020]">Dew Bridals</p>
+              <h3 class="font-display mt-1 text-base font-semibold">Bridal Couture</h3>
+            </div>
+          </button>
+
+          <button type="button"
+            data-lightbox-src="assets/images/garments/garments-collection.jpg"
+            data-lightbox-title="Contemporary Apparel Editorial Study"
+            data-lightbox-category="Fashion · Concept Showcase"
+            data-lightbox-desc="Demonstration fashion visual representing Dew Garments clothing collections and tailored apparel."
+            class="luxury-card reveal-up delay-400 group overflow-hidden text-left">
+            <div class="media-zoom-wrap relative aspect-[4/3]">
+              <img src="assets/images/garments/garments-collection.jpg" alt="Demonstration contemporary fashion editorial styling" class="h-full w-full object-cover" loading="lazy" />
+              <span class="demo-pill absolute top-2.5 left-2.5 bg-[#101012]/90 text-[#D4AF62]">Demo</span>
+            </div>
+            <div class="p-4">
+              <p class="font-nav text-[10px] font-semibold uppercase tracking-wider text-[#680C1A]">Dew Garments</p>
+              <h3 class="font-display mt-1 text-base font-semibold">Apparel Style</h3>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FINAL CTA -->
+    <section class="hero-corporate relative overflow-hidden py-24 text-center text-white">
+      <div class="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <span class="section-eyebrow section-eyebrow--light">Partner With Us</span>
+        <h2 class="font-display mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
+          YOUR VISION. OUR NEXT POSSIBILITY.
+        </h2>
+        <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-gray-200 sm:text-lg">
+          Reach Parakrama Group of Companies in Polonnaruwa or connect with any of our five specialized businesses anywhere in Sri Lanka.
+        </p>
+        <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="contact.html" class="btn-gold">Contact Parakrama Group</a>
+          <a href="https://wa.me/94729984072" target="_blank" rel="noopener noreferrer" class="btn-outline-gold">WhatsApp +94 72 998 4072</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="pg-lightbox" class="pg-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pg-lightbox-title">
+    <div class="relative mx-auto flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-[#D4AF62]/35 bg-[#111111] text-white shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 px-6 py-4">
+        <div>
+          <p id="pg-lightbox-category" class="font-nav text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4AF62]"></p>
+          <h3 id="pg-lightbox-title" class="font-display text-lg font-semibold text-white sm:text-xl"></h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="pg-lightbox-prev" type="button" aria-label="Previous item" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white hover:border-[#D4AF62] hover:text-[#D4AF62]">&larr;</button>
+          <button id="pg-lightbox-next" type="button" aria-label="Next item" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white hover:border-[#D4AF62] hover:text-[#D4AF62]">&rarr;</button>
+          <button id="pg-lightbox-close" type="button" aria-label="Close lightbox" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#D4AF62]/50 text-[#D4AF62] hover:bg-[#D4AF62] hover:text-black">&times;</button>
+        </div>
+      </div>
+      <div class="flex max-h-[65vh] items-center justify-center bg-black p-4">
+        <img id="pg-lightbox-img" src="" alt="" class="max-h-[60vh] w-auto rounded-lg object-contain" />
+      </div>
+      <div class="border-t border-white/10 px-6 py-4">
+        <p id="pg-lightbox-desc" class="text-sm text-gray-300"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Consistent Footer -->
+  <footer class="border-t border-[#D4AF62]/25 bg-[#0A0A0C] text-gray-300">
+    <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-12">
+        <div class="lg:col-span-4">
+          <div class="flex items-center gap-3.5">
+            <span class="logo-frame logo-badge-square h-14 w-14">
+              <img src="assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" loading="lazy" />
+            </span>
+            <div>
+              <p class="font-display text-lg font-semibold text-white">PARAKRAMA GROUP</p>
+              <p class="font-nav text-[11px] uppercase tracking-[0.2em] text-[#D4AF62]">Of Companies</p>
+            </div>
+          </div>
+          <p class="mt-5 text-sm leading-relaxed text-gray-400">
+            A generational conglomerate updated with a new vision — centered in Polonnaruwa and extending throughout Sri Lanka.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF62]">Navigation</h3>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="index.html" class="hover:text-white">Home</a></li>
+            <li><a href="about.html" class="hover:text-white">About Us</a></li>
+            <li><a href="businesses.html" class="hover:text-white">Our Businesses</a></li>
+            <li><a href="leadership.html" class="hover:text-white">Leadership</a></li>
+            <li><a href="portfolio.html" class="hover:text-white">Portfolio</a></li>
+            <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF62]">Subsidiaries</h3>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="businesses/software-developments.html" class="hover:text-white">Parakrama Software Developments</a></li>
+            <li><a href="businesses/graphics.html" class="hover:text-white">Parakrama Graphics</a></li>
+            <li><a href="businesses/photography.html" class="hover:text-white">Viduhansa Parakrama Photography</a></li>
+            <li><a href="businesses/dew-bridals.html" class="hover:text-white">Dew Bridals</a></li>
+            <li><a href="businesses/dew-garments.html" class="hover:text-white">Dew Garments</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="font-nav text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF62]">Official Contact</h3>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li><a href="mailto:parakramagroupnet@gmail.com" class="hover:text-[#D4AF62]">parakramagroupnet@gmail.com</a></li>
+            <li><a href="tel:+94117906409" class="hover:text-[#D4AF62]">Land: +94 11 790 6409</a></li>
+            <li><a href="tel:+94729984072" class="hover:text-[#D4AF62]">Mobile: +94 72 998 4072</a></li>
+            <li><a href="https://wa.me/94729984072" target="_blank" rel="noopener noreferrer" class="hover:text-[#D4AF62]">WhatsApp Direct</a></li>
+            <li><a href="https://gravatar.com/parakramagroup" target="_blank" rel="noopener noreferrer" class="hover:text-[#D4AF62]">Business Portal</a></li>
+            <li class="text-gray-400">Polonnaruwa, Sri Lanka</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-xs text-gray-500 sm:flex-row">
+        <p>&copy; <span data-current-year>2026</span> Parakrama Group of Companies. All rights reserved.</p>
+        <div class="flex items-center gap-6">
+          <a href="privacy-policy.html" class="hover:text-gray-300">Privacy Policy</a>
+          <a href="contact.html" class="hover:text-gray-300">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" class="back-to-top" aria-label="Back to top">
+    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

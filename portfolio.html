@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio &amp; Showcase | Parakrama Group of Companies</title>
+  <meta name="description" content="Explore categorized demonstration showcases across Parakrama Group's five divisions: Software Development, Graphic Design, Photography, Bridal, and Fashion." />
+  <meta property="og:title" content="Portfolio &amp; Showcase | Parakrama Group of Companies" />
+  <meta property="og:description" content="Interactive division showcase featuring software, graphics, photography, bridal styling, and fashion concepts." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Parakrama Group of Companies" />
+  <meta property="og:image" content="assets/logos/parakrama-group.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Portfolio &amp; Showcase | Parakrama Group of Companies" />
+  <meta name="twitter:description" content="Interactive division showcase featuring software, graphics, photography, bridal styling, and fashion concepts." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#7A1020" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { burgundy: '#7A1020', gold: '#D4AF62', cream: '#F7F3EB', obsidian: '#111111' },
+          fontFamily: { display: ['"Playfair Display"', 'Georgia', 'serif'], sans: ['Inter', 'sans-serif'], nav: ['"Plus Jakarta Sans"', 'sans-serif'] }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="portfolio" class="bg-[#FBF9F4] text-[#111111] antialiased">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header" class="site-header">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <span class="logo-frame logo-badge-square h-11 w-11 shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <img src="assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" />
+        </span>
+        <span class="flex flex-col">
+          <span class="font-display text-base font-semibold tracking-wide text-white sm:text-lg">PARAKRAMA GROUP</span>
+          <span class="font-nav text-[10px] uppercase tracking-[0.22em] text-[#D4AF62]">Of Companies</span>
+        </span>
+      </a>
+      <nav aria-label="Primary Navigation" class="hidden items-center gap-7 lg:flex">
+        <a href="index.html" data-nav="home" class="nav-link">Home</a>
+        <a href="about.html" data-nav="about" class="nav-link">About Us</a>
+        <a href="businesses.html" data-nav="businesses" class="nav-link">Our Businesses</a>
+        <a href="leadership.html" data-nav="leadership" class="nav-link">Leadership</a>
+        <a href="portfolio.html" data-nav="portfolio" class="nav-link">Portfolio</a>
+        <a href="contact.html" data-nav="contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="btn-gold hidden !px-5 !py-2.5 !text-xs sm:inline-flex">Let's Connect</a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#D4AF62]/35 bg-black/40 text-white lg:hidden">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu-panel" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="flex items-center justify-between border-b border-[#D4AF62]/20 px-5 py-4">
+      <div class="flex items-center gap-3">
+        <span class="logo-frame logo-badge-square h-10 w-10">
+          <img src="assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" />
+        </span>
+        <span class="font-display text-base font-semibold text-white">Parakrama Group</span>
+      </div>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#D4AF62]/35 text-[#D4AF62]">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="space-y-6 px-6 py-8">
+      <nav aria-label="Mobile Primary Navigation" class="flex flex-col space-y-4">
+        <a href="index.html" data-nav="home" class="font-display text-2xl text-white hover:text-[#D4AF62]">Home</a>
+        <a href="about.html" data-nav="about" class="font-display text-2xl text-white hover:text-[#D4AF62]">About Us</a>
+        <a href="businesses.html" data-nav="businesses" class="font-display text-2xl text-white hover:text-[#D4AF62]">Our Businesses</a>
+        <a href="leadership.html" data-nav="leadership" class="font-display text-2xl text-white hover:text-[#D4AF62]">Leadership</a>
+        <a href="portfolio.html" data-nav="portfolio" class="font-display text-2xl text-white hover:text-[#D4AF62]">Portfolio</a>
+        <a href="contact.html" data-nav="contact" class="font-display text-2xl text-white hover:text-[#D4AF62]">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn-gold w-full">Let's Connect</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="hero-corporate relative overflow-hidden pt-32 pb-20 text-white sm:pt-40 sm:pb-24">
+      <div class="absolute inset-0 opacity-20">
+        <img src="assets/images/corporate/hero-atmosphere.jpg" alt="" class="h-full w-full object-cover" aria-hidden="true" />
+      </div>
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="section-eyebrow section-eyebrow--light hero-enter">Division Capabilities</span>
+          <h1 class="font-display hero-enter-delay-1 mt-5 text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+            Curated Showcase Across Five Disciplines.
+          </h1>
+          <p class="hero-enter-delay-2 mt-6 text-lg leading-relaxed text-gray-200">
+            Explore illustrative visual concepts representing our five divisions — from software systems and brand graphics to photography, bridal couture, and contemporary garments.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <!-- Demonstration Transparency Banner -->
+        <div class="mb-10 rounded-xl border border-[#D4AF62]/50 bg-[#FAF5EC] px-6 py-4 text-sm text-[#374151]">
+          <span class="font-nav text-xs font-bold uppercase tracking-wider text-[#7A1020]">Demonstration Notice:</span>
+          The visuals below are clearly labelled <strong>Concept Showcase / Demonstration Projects</strong> illustrating each subsidiary's service categories and aesthetic direction, rather than completed client commissions.
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap items-center gap-3" role="group" aria-label="Filter showcase by division">
+          <button type="button" data-filter="all" aria-pressed="true" class="filter-btn is-active">All Divisions</button>
+          <button type="button" data-filter="software" aria-pressed="false" class="filter-btn">Software Development</button>
+          <button type="button" data-filter="graphics" aria-pressed="false" class="filter-btn">Graphic Design</button>
+          <button type="button" data-filter="photography" aria-pressed="false" class="filter-btn">Photography</button>
+          <button type="button" data-filter="bridals" aria-pressed="false" class="filter-btn">Bridal</button>
+          <button type="button" data-filter="garments" aria-pressed="false" class="filter-btn">Fashion</button>
+        </div>
+        <p id="portfolio-filter-status" class="mt-4 text-xs font-medium text-[#4B5563]" aria-live="polite">
+          Showing 10 demonstration showcase items in all divisions.
+        </p>
+
+        <!-- Responsive Masonry Showcase Grid -->
+        <div class="masonry-grid mt-10">
+          <!-- Software 1 -->
+          <article data-category="software" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/software/software-systems.jpg"
+              data-lightbox-title="Enterprise Analytics &amp; Business Management Concept"
+              data-lightbox-category="Parakrama Software Developments · Concept Showcase"
+              data-lightbox-desc="Illustrative dark-mode analytics dashboard interface demonstrating business management systems and custom software architecture."
+              data-lightbox-alt="Futuristic dark navy business analytics monitor interface concept"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/software/software-systems.jpg" alt="Futuristic dark navy business analytics monitor interface concept" class="w-full object-cover" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-[#050B18]/85 text-[#00E5FF]">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#1D7AFC]">Software Development</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Business Management System UI</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Click to inspect demonstration visual in lightbox.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Graphics 1 -->
+          <article data-category="graphics" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/graphics/graphics-hero.jpg"
+              data-lightbox-title="Brand Palette &amp; Visual System Study"
+              data-lightbox-category="Parakrama Graphics · Concept Showcase"
+              data-lightbox-desc="Illustrative creative studio study exploring color harmony, brand identity systems, and typography selection."
+              data-lightbox-alt="Creative studio color palette swatches for brand identity design"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/graphics/graphics-hero.jpg" alt="Creative studio color palette swatches for brand identity design" class="w-full object-cover" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-[#071124]/85 text-[#00D4FF]">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#2563EB]">Graphic Design</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Brand Identity Color Architecture</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Illustrative design studio capability preview.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Photography 1 -->
+          <article data-category="photography" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/photography/photo-event.jpg"
+              data-lightbox-title="Monochrome Architectural &amp; Gala Study"
+              data-lightbox-category="Viduhansa Parakrama Photography · Concept Showcase"
+              data-lightbox-desc="Demonstrative black-and-white architectural event framing emphasizing contrast, chandelier lighting, and spatial symmetry."
+              data-lightbox-alt="Black and white grand architectural hall representing event photography style"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/photography/photo-event.jpg" alt="Black and white grand architectural hall representing event photography style" class="w-full object-cover" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-black/85 text-white">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#111111]">Photography</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Monochrome Event Framing</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Demonstrative black-and-white editorial style.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Bridal 1 -->
+          <article data-category="bridals" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/bridals/bridals-hero.jpg"
+              data-lightbox-title="Couture Bridal Atelier Showcase"
+              data-lightbox-category="Dew Bridals · Concept Showcase"
+              data-lightbox-desc="Illustrative luxury bridal dressing salon aesthetic featuring ivory couture lace, gold accents, and burgundy drapery."
+              data-lightbox-alt="Luxury bridal atelier salon showcasing ivory gown and royal burgundy drapery"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/bridals/bridals-hero.jpg" alt="Luxury bridal atelier salon showcasing ivory gown and royal burgundy drapery" class="w-full object-cover" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-[#7A1020]/90 text-[#EAD29B]">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#7A1020]">Bridal</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Couture Bridal Salon Aesthetic</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Illustrative bridal styling &amp; dressing atmosphere.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Garments 1 -->
+          <article data-category="garments" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/garments/garments-hero.jpg"
+              data-lightbox-title="Contemporary Tailoring Showroom Concept"
+              data-lightbox-category="Dew Garments · Concept Showcase"
+              data-lightbox-desc="Illustrative showroom presentation in burgundy, gold, and black representing Dew Garments fashion collections."
+              data-lightbox-alt="Contemporary fashion showroom displaying burgundy and black tailored garments"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/garments/garments-hero.jpg" alt="Contemporary fashion showroom displaying burgundy and black tailored garments" class="w-full object-cover" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-[#101012]/90 text-[#D4AF62]">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#680C1A]">Fashion</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Burgundy &amp; Obsidian Collection Study</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Demonstrative garment showroom aesthetic.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Software 2 -->
+          <article data-category="software" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/software/software-web-apps.jpg"
+              data-lightbox-title="Custom Web Application Engineering"
+              data-lightbox-category="Parakrama Software Developments · Concept Showcase"
+              data-lightbox-desc="Illustrative software development environment highlighting clean code architecture and responsive web engineering."
+              data-lightbox-alt="Software developer laptop displaying application code"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/software/software-web-apps.jpg" alt="Software developer laptop displaying application code" class="w-full object-cover" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-[#050B18]/85 text-[#00E5FF]">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#1D7AFC]">Software Development</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Web Application Architecture</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Illustrative custom software engineering workflow.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Graphics 2 -->
+          <article data-category="graphics" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/graphics/graphics-branding.jpg"
+              data-lightbox-title="Editorial Poster &amp; Typography Direction"
+              data-lightbox-category="Parakrama Graphics · Concept Showcase"
+              data-lightbox-desc="Illustrative graphic composition study demonstrating bold geometric hierarchy and advertising layout discipline."
+              data-lightbox-alt="Modernist graphic design poster exhibition showcasing typography"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/graphics/graphics-branding.jpg" alt="Modernist graphic design poster exhibition showcasing typography" class="w-full object-cover" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-[#071124]/85 text-[#00D4FF]">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#2563EB]">Graphic Design</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Editorial Poster &amp; Ad Composition</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Demonstrative advertising &amp; typography study.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Photography 2 -->
+          <article data-category="photography" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/photography/photo-wedding.jpg"
+              data-lightbox-title="Timeless Bridal &amp; Floral Detail Study"
+              data-lightbox-category="Viduhansa Parakrama Photography · Concept Showcase"
+              data-lightbox-desc="Illustrative wedding detail photography capturing soft natural tones and intimate ceremony craftsmanship."
+              data-lightbox-alt="Fine-art wedding bouquet floral detail photography study"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/photography/photo-wedding.jpg" alt="Fine-art wedding bouquet floral detail photography study" class="w-full object-cover grayscale" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-black/85 text-white">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#111111]">Photography</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Wedding Detail Chiaroscuro</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Demonstrative wedding storytelling study.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Bridal 2 -->
+          <article data-category="bridals" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/bridals/bridals-draping.jpg"
+              data-lightbox-title="Traditional Silk &amp; Gold Zari Draping"
+              data-lightbox-category="Dew Bridals · Concept Showcase"
+              data-lightbox-desc="Illustrative heritage bridal silk saree and gold ornamentation reflecting classic Sri Lankan &amp; South Asian bridal grace."
+              data-lightbox-alt="Traditional crimson and gold silk bridal saree draping"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/bridals/bridals-draping.jpg" alt="Traditional crimson and gold silk bridal saree draping" class="w-full object-cover" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-[#7A1020]/90 text-[#EAD29B]">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#7A1020]">Bridal</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Heritage Silk &amp; Gold Styling</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Demonstrative bridal dressing tradition.</p>
+              </div>
+            </button>
+          </article>
+
+          <!-- Garments 2 -->
+          <article data-category="garments" class="masonry-item luxury-card group overflow-hidden bg-white">
+            <button type="button"
+              data-lightbox-src="assets/images/garments/garments-collection.jpg"
+              data-lightbox-title="Precision Cutting &amp; Custom Garment Craft"
+              data-lightbox-category="Dew Garments · Concept Showcase"
+              data-lightbox-desc="Illustrative tailoring craft showcasing precision fabric cutting for custom clothing and seasonal apparel lines."
+              data-lightbox-alt="Tailor cutting patterned fabric precisely for custom clothing"
+              class="block w-full text-left focus:outline-none">
+              <div class="media-zoom-wrap relative">
+                <img src="assets/images/garments/garments-collection.jpg" alt="Tailor cutting patterned fabric precisely for custom clothing" class="w-full object-cover" loading="lazy" />
+                <span class="demo-pill absolute top-3 left-3 bg-[#101012]/90 text-[#D4AF62]">Concept Showcase</span>
+              </div>
+              <div class="p-6">
+                <p class="font-nav text-[11px] font-semibold uppercase tracking-[0.16em] text-[#680C1A]">Fashion</p>
+                <h2 class="font-display mt-1.5 text-xl font-semibold text-[#111111]">Bespoke Garment Craftsmanship</h2>
+                <p class="mt-2 text-xs text-[#4B5563]">Demonstrative custom clothing studio craft.</p>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Full-Screen Lightbox -->
+  <div id="pg-lightbox" class="pg-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pg-lightbox-title">
+    <div class="relative mx-auto flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-[#D4AF62]/35 bg-[#111111] text-white shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 px-6 py-4">
+        <div>
+          <p id="pg-lightbox-category" class="font-nav text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D4AF62]"></p>
+          <h3 id="pg-lightbox-title" class="font-display text-lg font-semibold text-white sm:text-xl"></h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="pg-lightbox-prev" type="button" aria-label="Previous item" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white hover:border-[#D4AF62] hover:text-[#D4AF62]">
+            &larr;
+          </button>
+          <button id="pg-lightbox-next" type="button" aria-label="Next item" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white hover:border-[#D4AF62] hover:text-[#D4AF62]">
+            &rarr;
+          </button>
+          <button id="pg-lightbox-close" type="button" aria-label="Close lightbox" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#D4AF62]/50 text-[#D4AF62] hover:bg-[#D4AF62] hover:text-black">
+            &times;
+          </button>
+        </div>
+      </div>
+      <div class="flex max-h-[65vh] items-center justify-center bg-black p-4">
+        <img id="pg-lightbox-img" src="" alt="" class="max-h-[60vh] w-auto rounded-lg object-contain" />
+      </div>
+      <div class="border-t border-white/10 px-6 py-4">
+        <p id="pg-lightbox-desc" class="text-sm text-gray-300"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="border-t border-[#D4AF62]/25 bg-[#0A0A0C] text-gray-300">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
+        <div class="flex items-center gap-3">
+          <span class="logo-frame logo-badge-square h-12 w-12">
+            <img src="assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" loading="lazy" />
+          </span>
+          <div>
+            <p class="font-display text-base font-semibold text-white">Parakrama Group of Companies</p>
+            <p class="text-xs text-gray-400">Polonnaruwa &middot; Throughout Sri Lanka</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-6 text-xs text-gray-400">
+          <a href="index.html" class="hover:text-white">Home</a>
+          <a href="about.html" class="hover:text-white">About Us</a>
+          <a href="businesses.html" class="hover:text-white">Our Businesses</a>
+          <a href="leadership.html" class="hover:text-white">Leadership</a>
+          <a href="contact.html" class="hover:text-white">Contact</a>
+          <a href="privacy-policy.html" class="hover:text-white">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" class="back-to-top" aria-label="Back to top">
+    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
