@@ -44,10 +44,10 @@
   <link rel="stylesheet" href="css/responsive.css" />
 </head>
 <body data-page="contact" class="bg-[#FBF9F4] text-[#111111] antialiased">
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#main-content" class="skip-link sr-only focus:not-sr-only">Skip to main content</a>
 
   <!-- Header -->
-  <header id="site-header" class="site-header">
+  <header id="site-header" class="site-header bg-[#111111]/85 backdrop-blur-md">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
       <a href="index.html" class="flex items-center gap-3 group">
         <span class="logo-frame logo-badge-square h-11 w-11 shrink-0 transition-transform duration-300 group-hover:scale-105">
@@ -80,7 +80,7 @@
   </header>
 
   <!-- Mobile Drawer -->
-  <div id="mobile-menu" class="mobile-menu-panel" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+  <div id="mobile-menu" class="mobile-menu-panel fixed inset-0 z-50 translate-x-full bg-[#0C080A]" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
     <div class="flex items-center justify-between border-b border-[#D4AF62]/20 px-5 py-4">
       <div class="flex items-center gap-3">
         <span class="logo-frame logo-badge-square h-10 w-10">
@@ -109,10 +109,11 @@
 
   <main id="main-content">
     <!-- Hero -->
-    <section class="hero-corporate relative overflow-hidden pt-32 pb-20 text-white sm:pt-40 sm:pb-24">
+    <section class="hero-corporate relative overflow-hidden bg-[#1D0409] pt-28 pb-16 text-white sm:pt-40 sm:pb-24">
       <div class="absolute inset-0 opacity-20">
         <img src="assets/images/corporate/hero-atmosphere.jpg" alt="" class="h-full w-full object-cover" aria-hidden="true" />
       </div>
+      <div class="absolute inset-0 bg-gradient-to-b from-[#0A0A0C]/90 via-[#28040A]/75 to-[#0A0A0C]/90" aria-hidden="true"></div>
       <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
           <span class="section-eyebrow section-eyebrow--light hero-enter">Official Communications</span>
@@ -274,7 +275,7 @@
 
           <!-- Location & Configuration Notes -->
           <div class="space-y-6 lg:col-span-5">
-            <div class="dark-luxury-card reveal-up delay-100 p-8 text-white">
+            <div class="dark-luxury-card reveal-up delay-100 bg-[#140A0D] p-8 text-white">
               <span class="section-eyebrow section-eyebrow--light">Location &amp; Network</span>
               <h3 class="font-display mt-3 text-2xl font-semibold text-white">Centered in Polonnaruwa. Connected Across Sri Lanka.</h3>
               <p class="mt-4 text-sm leading-relaxed text-gray-300">

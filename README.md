@@ -84,16 +84,24 @@ Run any local static web server from the project root folder (recommended over o
 
 ---
 
-## Static Deployment Instructions
+## Static Deployment Instructions (GitHub Pages & Static Hosts)
 
-1. Upload the entire directory contents (`index.html`, `about.html`, `businesses.html`, `leadership.html`, `portfolio.html`, `contact.html`, `privacy-policy.html`, `businesses/`, `assets/`, `css/`, `js/`, `robots.txt`, `sitemap.xml`) to any static host:
-   - **GitHub Pages**
-   - **Netlify** (drag-and-drop deploy or Git-linked static publish with no build command)
-   - **Cloudflare Pages** (framework preset: None, output directory: `/`)
-   - **Vercel** (static deployment, no build step)
-   - **Apache / Nginx / cPanel** (`public_html/`)
-2. Update the placeholder domain `https://parakramagroup.lk` inside `robots.txt` and `sitemap.xml` to your live production domain once DNS is configured.
-3. **Contact Form Backend Integration:** Because this is a static site, `js/contact.js` validates inputs in the browser and builds pre-filled `mailto:` and WhatsApp links without falsely claiming automated server email transmission. To enable silent background delivery later, connect a form service (such as Formspree or Web3Forms) after confirming the preferred recipient address.
+> **Important for GitHub Web Uploads:** GitHub's **"Add files -> Upload files"** page skips subfolders if you only select root files. Make sure all four subdirectories (`assets/`, `businesses/`, `css/`, `js/`) plus `.nojekyll` are pushed alongside the root `.html` files.
+
+### Deploying to GitHub Pages via Git CLI (Recommended)
+
+From inside the `Parakrama-Group-Of-Companies` project folder:
+
+```bash
+git add -A
+git commit -m "Publish full site including assets, css, js, and businesses"
+git push origin main
+```
+
+1. Ensure **Settings -> Pages -> Source** is set to **Deploy from a branch** (`main` / `/(root)`).
+2. The included `.nojekyll` file disables Jekyll processing so GitHub Pages serves `assets/`, `css/`, `js/`, and `businesses/` directly.
+3. Live URL: `https://parakramagroup.github.io/Parakrama-Group-Of-Companies/` (already configured in `robots.txt` and `sitemap.xml`).
+4. **Contact Form Integration:** The contact form validates inputs client-side and offers direct `mailto:` and WhatsApp handoff. To enable silent background delivery later, connect a form service (such as Formspree or Web3Forms) after confirming the preferred recipient address.
 
 ---
 

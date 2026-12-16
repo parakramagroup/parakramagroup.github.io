@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://parakramagroup.lk/sitemap.xml
+Sitemap: https://parakramagroup.github.io/Parakrama-Group-Of-Companies/sitemap.xml

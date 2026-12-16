@@ -61,10 +61,10 @@
   <link rel="stylesheet" href="css/responsive.css" />
 </head>
 <body data-page="home" class="bg-[#FBF9F4] text-[#111111] antialiased">
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <a href="#main-content" class="skip-link sr-only focus:not-sr-only">Skip to main content</a>
 
   <!-- Sticky Transparent Header -->
-  <header id="site-header" class="site-header">
+  <header id="site-header" class="site-header bg-[#111111]/80 backdrop-blur-md">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
       <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
         <span class="logo-frame logo-badge-square h-11 w-11 shrink-0 transition-transform duration-300 group-hover:scale-105">
@@ -97,7 +97,7 @@
   </header>
 
   <!-- Mobile Drawer -->
-  <div id="mobile-menu" class="mobile-menu-panel" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+  <div id="mobile-menu" class="mobile-menu-panel fixed inset-0 z-50 translate-x-full bg-[#0C080A]" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
     <div class="flex items-center justify-between border-b border-[#D4AF62]/20 px-5 py-4">
       <div class="flex items-center gap-3">
         <span class="logo-frame logo-badge-square h-10 w-10">
@@ -137,12 +137,12 @@
 
   <main id="main-content">
     <!-- 1. HERO SECTION -->
-    <section class="hero-corporate relative flex min-h-screen items-center overflow-hidden pt-28 pb-20 text-white">
+    <section class="hero-corporate relative flex min-h-screen items-center overflow-hidden bg-[#1D0409] pt-24 pb-16 text-white sm:pt-28 sm:pb-20">
       <!-- Atmospheric Architectural Background -->
       <div class="absolute inset-0 opacity-25">
         <img src="assets/images/corporate/hero-atmosphere.jpg" alt="" class="h-full w-full object-cover" aria-hidden="true" />
       </div>
-      <div class="absolute inset-0 bg-gradient-to-r from-[#0A0A0C]/95 via-[#28040A]/75 to-[#0A0A0C]/85" aria-hidden="true"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-[#0A0A0C]/90 via-[#28040A]/80 to-[#0A0A0C]/95 lg:bg-gradient-to-r lg:from-[#0A0A0C]/95 lg:via-[#28040A]/75 lg:to-[#0A0A0C]/85" aria-hidden="true"></div>
 
       <div class="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="grid items-center gap-14 lg:grid-cols-12">
@@ -173,9 +173,9 @@
 
           <!-- Royal Lion Emblem Focal Showcase -->
           <div class="flex justify-center lg:col-span-5 lg:justify-end">
-            <div class="hero-emblem-halo relative flex items-center justify-center rounded-full p-6 sm:p-10">
+            <div class="hero-emblem-halo relative flex items-center justify-center rounded-full p-4 sm:p-10">
               <div class="animate-emblem-float overflow-hidden rounded-full border-2 border-[#D4AF62]/70 bg-[#111111] p-2 shadow-2xl">
-                <div class="logo-frame aspect-square w-60 rounded-full sm:w-80 lg:w-[340px]">
+                <div class="logo-frame aspect-square w-48 rounded-full sm:w-72 lg:w-[340px]">
                   <img src="assets/logos/parakrama-group.jpg" alt="Original royal gold lion emblem of Parakrama Group of Companies" />
                 </div>
               </div>
@@ -570,7 +570,8 @@
     </section>
 
     <!-- 7. FINAL CTA -->
-    <section class="hero-corporate relative overflow-hidden py-24 text-center text-white">
+    <section class="hero-corporate relative overflow-hidden bg-[#1D0409] py-20 text-center text-white sm:py-24">
+      <div class="absolute inset-0 bg-gradient-to-br from-[#28040A]/90 via-[#1A0408]/95 to-[#0A0A0C]/95" aria-hidden="true"></div>
       <div class="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <span class="section-eyebrow section-eyebrow--light">Partner With Us</span>
         <h2 class="font-display mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
@@ -588,7 +589,7 @@
   </main>
 
   <!-- Lightbox Modal -->
-  <div id="pg-lightbox" class="pg-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pg-lightbox-title">
+  <div id="pg-lightbox" class="pg-lightbox fixed inset-0 z-50 opacity-0 pointer-events-none" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pg-lightbox-title">
     <div class="relative mx-auto flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-[#D4AF62]/35 bg-[#111111] text-white shadow-2xl">
       <div class="flex items-center justify-between border-b border-white/10 px-6 py-4">
         <div>
