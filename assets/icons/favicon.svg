@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Parakrama Group Crest">
+  <defs>
+    <linearGradient id="pg-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D78B"/>
+      <stop offset="50%" stop-color="#D4AF62"/>
+      <stop offset="100%" stop-color="#9A7630"/>
+    </linearGradient>
+    <linearGradient id="pg-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7A1020"/>
+      <stop offset="100%" stop-color="#1E0408"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#pg-bg)"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="url(#pg-gold)" stroke-width="1.5" stroke-opacity="0.75"/>
+  <path d="M23 19h12.5c6.2 0 10.5 3.6 10.5 9.2 0 5.7-4.3 9.3-10.5 9.3H28.5V46H23V19zm5.5 5v8.5h6.5c3.4 0 5.5-1.7 5.5-4.3 0-2.6-2.1-4.2-5.5-4.2h-6.5z" fill="url(#pg-gold)"/>
+  <circle cx="32" cy="12.5" r="2" fill="url(#pg-gold)"/>
+</svg>

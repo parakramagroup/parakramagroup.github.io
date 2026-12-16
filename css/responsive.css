@@ -1,0 +1,72 @@
+/* ==========================================================================
+   PARAKRAMA GROUP OF COMPANIES — RESPONSIVE REFINEMENTS
+   Mobile-first breakpoints across Android, iPhone, Tablet, Laptop, Desktop
+   ========================================================================== */
+
+@media (max-width: 639px) {
+  .hero-title-clamp {
+    font-size: 2.25rem;
+    line-height: 1.12;
+  }
+
+  .btn-gold,
+  .btn-outline-gold,
+  .btn-burgundy {
+    width: 100%;
+    padding: 0.95rem 1.25rem;
+  }
+
+  .back-to-top {
+    right: 1rem;
+    bottom: 1rem;
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .hero-title-clamp {
+    font-size: 3.15rem;
+    line-height: 1.1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-title-clamp {
+    font-size: 4.15rem;
+    line-height: 1.07;
+  }
+}
+
+/* Touch Device Minimum Hit Targets */
+@media (pointer: coarse) {
+  .nav-link,
+  .filter-btn,
+  button,
+  a {
+    min-height: 40px;
+  }
+}
+
+/* Safe Aspect Ratios for Masonry / Gallery Items */
+.masonry-grid {
+  column-count: 1;
+  column-gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .masonry-grid {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid {
+    column-count: 3;
+  }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+}

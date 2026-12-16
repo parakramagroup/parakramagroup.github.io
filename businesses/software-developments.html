@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parakrama Software Developments | Engineering Digital Possibilities</title>
+  <meta name="description" content="Parakrama Software Developments delivers website development, custom software, web applications, business management systems, and technology consulting in Sri Lanka." />
+  <meta property="og:title" content="Parakrama Software Developments | Parakrama Group" />
+  <meta property="og:description" content="Engineering Digital Possibilities — software engineering and technology division of Parakrama Group of Companies." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Parakrama Group of Companies" />
+  <meta property="og:image" content="../assets/logos/parakrama-software-developments.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Parakrama Software Developments | Engineering Digital Possibilities" />
+  <meta name="twitter:description" content="Website development, custom software, web applications, business management systems, and technology consulting." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#050B18" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body data-page="businesses" class="bg-[#050B18] text-slate-100 antialiased">
+  <a href="#main-content" class="skip-link sr-only focus:not-sr-only">Skip to main content</a>
+
+  <!-- Software Division Header -->
+  <header id="site-header" class="site-header site-header--software bg-[#050B18]/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="software-developments.html" class="flex items-center gap-3 group">
+        <span class="logo-frame logo-badge-square h-11 w-11 shrink-0 !border-[#00E5FF]/45 transition-transform duration-300 group-hover:scale-105">
+          <img src="../assets/logos/parakrama-software-developments.jpg" alt="Parakrama Software Developments logo" />
+        </span>
+        <span class="flex flex-col">
+          <span class="font-nav text-sm font-bold tracking-wide text-white sm:text-base">PARAKRAMA SOFTWARE</span>
+          <span class="font-nav text-[10px] uppercase tracking-[0.2em] text-[#00E5FF]">A Parakrama Group Division</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden items-center gap-7 lg:flex">
+        <a href="../index.html" class="nav-link">Group Home</a>
+        <a href="../businesses.html" data-nav="businesses" class="nav-link">All Businesses</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#capabilities" class="nav-link">Capabilities</a>
+        <a href="#showcase" class="nav-link">Showcase</a>
+        <a href="../contact.html?division=software" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="../contact.html?division=software" class="hidden rounded-md bg-[#00E5FF] px-5 py-2.5 font-nav text-xs font-bold uppercase tracking-wider text-[#050B18] transition hover:bg-cyan-300 sm:inline-flex">Start a Project</a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#00E5FF]/40 bg-[#0A162C] text-white lg:hidden">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu-panel fixed inset-0 z-50 translate-x-full !bg-[#050B18]" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="flex items-center justify-between border-b border-[#00E5FF]/20 px-5 py-4">
+      <span class="font-nav text-sm font-bold text-[#00E5FF]">PARAKRAMA SOFTWARE DEVELOPMENTS</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex h-11 w-11 items-center justify-center rounded-md border border-[#00E5FF]/40 text-[#00E5FF]">&times;</button>
+    </div>
+    <div class="space-y-6 px-6 py-8">
+      <nav class="flex flex-col space-y-4">
+        <a href="../index.html" class="font-nav text-lg text-white hover:text-[#00E5FF]">Parakrama Group Home</a>
+        <a href="../businesses.html" class="font-nav text-lg text-white hover:text-[#00E5FF]">All Five Businesses</a>
+        <a href="#services" class="font-nav text-lg text-white hover:text-[#00E5FF]">Software Services</a>
+        <a href="#capabilities" class="font-nav text-lg text-white hover:text-[#00E5FF]">Capabilities</a>
+        <a href="#showcase" class="font-nav text-lg text-white hover:text-[#00E5FF]">Showcase</a>
+        <a href="../contact.html?division=software" class="font-nav text-lg text-[#00E5FF]">Request Consultation</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Tech Hero -->
+    <section class="relative overflow-hidden border-b border-[#00E5FF]/15 pt-32 pb-24 sm:pt-40 sm:pb-32">
+      <div class="absolute inset-0 opacity-35">
+        <img src="../assets/images/software/software-hero.jpg" alt="" class="h-full w-full object-cover" aria-hidden="true" />
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-br from-[#050B18]/95 via-[#07152E]/85 to-[#050B18]/95" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <a href="../businesses.html" class="inline-flex items-center gap-2 font-nav text-xs font-semibold uppercase tracking-[0.16em] text-cyan-300/90 hover:text-[#00E5FF]">
+              &larr; Parakrama Group &middot; Division 01
+            </a>
+            <h1 class="font-nav hero-enter-delay-1 mt-5 text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+              ENGINEERING DIGITAL <span class="text-[#00E5FF]">POSSIBILITIES.</span>
+            </h1>
+            <p class="hero-enter-delay-2 mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+              Parakrama Software Developments is the technology engine of Parakrama Group — building custom software, web applications, websites, business management systems, and strategic digital solutions across Sri Lanka.
+            </p>
+            <div class="hero-enter-delay-3 mt-10 flex flex-wrap gap-4">
+              <a href="../contact.html?division=software" class="rounded-md bg-[#00E5FF] px-7 py-3.5 font-nav text-xs font-bold uppercase tracking-wider text-[#050B18] shadow-lg shadow-cyan-500/20 transition hover:bg-cyan-300">
+                Discuss Your Project
+              </a>
+              <a href="#services" class="rounded-md border border-[#00E5FF]/45 px-7 py-3.5 font-nav text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#00E5FF]/10">
+                Explore Solutions
+              </a>
+            </div>
+          </div>
+
+          <div class="flex justify-center lg:col-span-5 lg:justify-end">
+            <div class="rounded-2xl border border-[#00E5FF]/35 bg-[#0A162C]/80 p-5 shadow-2xl shadow-cyan-500/10 backdrop-blur">
+              <div class="logo-frame logo-badge-square w-60 rounded-xl !border-[#00E5FF]/30 sm:w-72">
+                <img src="../assets/logos/parakrama-software-developments.jpg" alt="Original Parakrama Software Developments logo" />
+              </div>
+              <p class="mt-4 text-center font-nav text-[11px] uppercase tracking-[0.2em] text-[#00E5FF]">
+                Software Engineering &amp; Technology
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services -->
+    <section id="services" class="py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="font-nav text-xs font-bold uppercase tracking-[0.22em] text-[#00E5FF]">Core Service Suite</span>
+          <h2 class="mt-3 font-display text-3xl font-semibold text-white sm:text-4xl">Digital Systems Built for Modern Businesses</h2>
+        </div>
+
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="reveal-up rounded-xl border border-[#00E5FF]/20 bg-[#0A162C] p-7 transition hover:border-[#00E5FF]/60">
+            <span class="font-nav text-xs font-bold text-[#00E5FF]">01</span>
+            <h3 class="mt-3 font-nav text-xl font-semibold text-white">Website Development</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">Fast, responsive, accessible corporate websites and landing platforms engineered for clarity and reliability.</p>
+          </article>
+          <article class="reveal-up delay-100 rounded-xl border border-[#00E5FF]/20 bg-[#0A162C] p-7 transition hover:border-[#00E5FF]/60">
+            <span class="font-nav text-xs font-bold text-[#00E5FF]">02</span>
+            <h3 class="mt-3 font-nav text-xl font-semibold text-white">Software Development</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">Structured application engineering tailored to streamline organizational operations and service delivery.</p>
+          </article>
+          <article class="reveal-up delay-200 rounded-xl border border-[#00E5FF]/20 bg-[#0A162C] p-7 transition hover:border-[#00E5FF]/60">
+            <span class="font-nav text-xs font-bold text-[#00E5FF]">03</span>
+            <h3 class="mt-3 font-nav text-xl font-semibold text-white">Custom Business Solutions</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">Purpose-built software modules aligned to your company's exact workflows, reporting, and operational rules.</p>
+          </article>
+          <article class="reveal-up rounded-xl border border-[#00E5FF]/20 bg-[#0A162C] p-7 transition hover:border-[#00E5FF]/60">
+            <span class="font-nav text-xs font-bold text-[#00E5FF]">04</span>
+            <h3 class="mt-3 font-nav text-xl font-semibold text-white">Web Applications</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">Interactive browser-based portals and customer platforms engineered for modern multi-device access.</p>
+          </article>
+          <article class="reveal-up delay-100 rounded-xl border border-[#00E5FF]/20 bg-[#0A162C] p-7 transition hover:border-[#00E5FF]/60">
+            <span class="font-nav text-xs font-bold text-[#00E5FF]">05</span>
+            <h3 class="mt-3 font-nav text-xl font-semibold text-white">Business Management Systems</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">Centralized dashboards for inventory, client coordination, scheduling, and operational visibility.</p>
+          </article>
+          <article class="reveal-up delay-200 rounded-xl border border-[#00E5FF]/20 bg-[#0A162C] p-7 transition hover:border-[#00E5FF]/60">
+            <span class="font-nav text-xs font-bold text-[#00E5FF]">06</span>
+            <h3 class="mt-3 font-nav text-xl font-semibold text-white">Digital Solutions &amp; Tech Consulting</h3>
+            <p class="mt-3 text-sm leading-relaxed text-slate-300">Practical guidance on architecture modernization, digital presence, and technology adoption across Sri Lanka.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Capabilities -->
+    <section id="capabilities" class="border-y border-[#00E5FF]/15 bg-[#071124] py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <span class="font-nav text-xs font-bold uppercase tracking-[0.22em] text-[#00E5FF]">Development Approach</span>
+            <h2 class="mt-3 font-display text-3xl font-semibold text-white sm:text-4xl">Precision Architecture from Concept to Launch</h2>
+            <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+              Supported by advanced software engineering leadership within Parakrama Group, every solution prioritizes clean architecture, usability, security discipline, and maintainable growth.
+            </p>
+          </div>
+          <div class="grid gap-5 sm:grid-cols-2 lg:col-span-7">
+            <div class="rounded-xl border border-white/10 bg-[#050B18] p-6">
+              <h3 class="font-nav text-base font-semibold text-[#00E5FF]">Discovery &amp; System Design</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-300">Mapping business bottlenecks into clear technical specifications before engineering begins.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 bg-[#050B18] p-6">
+              <h3 class="font-nav text-base font-semibold text-[#00E5FF]">Frontend &amp; Interface Craft</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-300">Responsive, accessible interfaces built for desktop operators and mobile users alike.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 bg-[#050B18] p-6">
+              <h3 class="font-nav text-base font-semibold text-[#00E5FF]">Custom Integration Ready</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-300">Modular software components designed to connect cleanly with your existing workflows.</p>
+            </div>
+            <div class="rounded-xl border border-white/10 bg-[#050B18] p-6">
+              <h3 class="font-nav text-base font-semibold text-[#00E5FF]">Ongoing Advisory</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-300">Dedicated technology consulting for growing enterprises centered in Polonnaruwa and islandwide.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concept Showcase -->
+    <section id="showcase" class="py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <span class="font-nav text-xs font-bold uppercase tracking-[0.22em] text-[#00E5FF]">Demonstration Visuals</span>
+            <h2 class="mt-3 font-display text-3xl font-semibold text-white sm:text-4xl">Technology Concept Showcase</h2>
+            <p class="mt-2 text-sm text-slate-400">Illustrative demonstration concepts representing software engineering and UI capabilities.</p>
+          </div>
+          <a href="../portfolio.html?category=software" class="font-nav text-xs font-semibold uppercase tracking-wider text-[#00E5FF] hover:underline">View in Group Portfolio &rarr;</a>
+        </div>
+
+        <div class="mt-10 grid gap-8 md:grid-cols-2">
+          <button type="button"
+            data-lightbox-src="../assets/images/software/software-systems.jpg"
+            data-lightbox-title="Business Management Analytics Concept"
+            data-lightbox-category="Parakrama Software Developments · Concept Showcase"
+            data-lightbox-desc="Illustrative dark-navy dashboard concept demonstrating enterprise metrics and business management software UI."
+            class="group overflow-hidden rounded-2xl border border-[#00E5FF]/25 bg-[#0A162C] text-left transition hover:border-[#00E5FF]">
+            <div class="media-zoom-wrap relative aspect-[4/3]">
+              <img src="../assets/images/software/software-systems.jpg" alt="Concept analytics interface on obsidian display" class="h-full w-full object-cover" loading="lazy" />
+              <span class="demo-pill absolute top-3 left-3 bg-[#050B18]/90 text-[#00E5FF]">Concept Showcase</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-nav text-lg font-semibold text-white">Enterprise Management System UI</h3>
+              <p class="mt-1.5 text-xs text-slate-300">Demonstrative interface study for custom business management solutions.</p>
+            </div>
+          </button>
+
+          <button type="button"
+            data-lightbox-src="../assets/images/software/software-web-apps.jpg"
+            data-lightbox-title="Web Application Engineering Environment"
+            data-lightbox-category="Parakrama Software Developments · Concept Showcase"
+            data-lightbox-desc="Illustrative software development workflow representing custom web applications and clean codebase delivery."
+            class="group overflow-hidden rounded-2xl border border-[#00E5FF]/25 bg-[#0A162C] text-left transition hover:border-[#00E5FF]">
+            <div class="media-zoom-wrap relative aspect-[4/3]">
+              <img src="../assets/images/software/software-web-apps.jpg" alt="Software developer laptop coding web application" class="h-full w-full object-cover" loading="lazy" />
+              <span class="demo-pill absolute top-3 left-3 bg-[#050B18]/90 text-[#00E5FF]">Concept Showcase</span>
+            </div>
+            <div class="p-6">
+              <h3 class="font-nav text-lg font-semibold text-white">Web Application Architecture</h3>
+              <p class="mt-1.5 text-xs text-slate-300">Demonstrative software development and custom platform engineering.</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Division CTA -->
+        <div class="mt-16 rounded-2xl border border-[#00E5FF]/35 bg-gradient-to-r from-[#0A162C] via-[#0E2247] to-[#0A162C] p-8 sm:p-12">
+          <div class="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+            <div>
+              <h3 class="font-display text-2xl font-semibold text-white sm:text-3xl">Ready to Build Your Digital Platform?</h3>
+              <p class="mt-2 text-sm text-slate-300">Connect with Parakrama Software Developments via our main group channel or WhatsApp.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="../contact.html?division=software" class="rounded-md bg-[#00E5FF] px-6 py-3 font-nav text-xs font-bold uppercase tracking-wider text-[#050B18] hover:bg-cyan-300">Contact Software Team</a>
+              <a href="https://wa.me/94729984072" target="_blank" rel="noopener noreferrer" class="rounded-md border border-white/25 px-6 py-3 font-nav text-xs font-semibold uppercase tracking-wider text-white hover:border-[#00E5FF]">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="pg-lightbox" class="pg-lightbox fixed inset-0 z-50 opacity-0 pointer-events-none" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pg-lightbox-title">
+    <div class="relative mx-auto flex max-h-[92vh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-[#00E5FF]/35 bg-[#050B18] text-white shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 px-6 py-4">
+        <div>
+          <p id="pg-lightbox-category" class="font-nav text-[11px] font-semibold uppercase tracking-[0.18em] text-[#00E5FF]"></p>
+          <h3 id="pg-lightbox-title" class="font-display text-lg font-semibold text-white sm:text-xl"></h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="pg-lightbox-prev" type="button" aria-label="Previous item" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white">&larr;</button>
+          <button id="pg-lightbox-next" type="button" aria-label="Next item" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 text-white">&rarr;</button>
+          <button id="pg-lightbox-close" type="button" aria-label="Close lightbox" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#00E5FF]/50 text-[#00E5FF]">&times;</button>
+        </div>
+      </div>
+      <div class="flex max-h-[65vh] items-center justify-center bg-black p-4">
+        <img id="pg-lightbox-img" src="" alt="" class="max-h-[60vh] w-auto rounded-lg object-contain" />
+      </div>
+      <div class="border-t border-white/10 px-6 py-4"><p id="pg-lightbox-desc" class="text-sm text-slate-300"></p></div>
+    </div>
+  </div>
+
+  <footer class="border-t border-[#00E5FF]/20 bg-[#030711] text-slate-400">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 py-12 sm:flex-row sm:px-6 lg:px-8">
+      <div class="flex items-center gap-3">
+        <span class="logo-frame logo-badge-square h-11 w-11"><img src="../assets/logos/parakrama-group.jpg" alt="Parakrama Group of Companies logo" loading="lazy" /></span>
+        <div>
+          <p class="font-display text-sm font-semibold text-white">Parakrama Software Developments</p>
+          <p class="text-xs">Division of Parakrama Group of Companies &middot; parakramagroupnet@gmail.com</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap gap-5 text-xs">
+        <a href="../index.html" class="hover:text-white">Group Home</a>
+        <a href="../businesses.html" class="hover:text-white">All Businesses</a>
+        <a href="../contact.html?division=software" class="hover:text-white">Contact</a>
+        <a href="../privacy-policy.html" class="hover:text-white">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" class="back-to-top" aria-label="Back to top">
+    <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
+  </button>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/animations.js"></script>
+  <script src="../js/portfolio.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
